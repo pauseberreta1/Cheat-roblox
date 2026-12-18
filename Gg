@@ -15,7 +15,7 @@ box.BackgroundColor3 = Color3.fromRGB(28, 22, 38)
 box.TextColor3 = Color3.fromRGB(245, 240, 255)
 box.Font = Enum.Font.GothamBold
 box.TextSize = 14
-box.Text = "NEXUS UI TEST OK"
+box.Text = "NEXUS UI TEST  nhwik OK"
 box.Parent = testGui
 
 print("Test GUI created in:", parentTarget:GetFullName())
